@@ -12,22 +12,8 @@
 
 ## 📸 Preview
 
-```
-Score: 14    Moves: 14    Level: 1    Time: 23
+<img width="553" height="601" alt="image" src="https://github.com/user-attachments/assets/f8ee1e16-d7d8-4708-9412-976719c7cbe7" />
 
-####################
-#                  #
-################## #
-#                # #
-# ############## # #
-# #              # #
-# # ##########   # #
-# #          P # # #
-############ ###  E#
-####################
-```
-
----
 
 ## ✨ Features
 
@@ -137,16 +123,6 @@ div  $t1,$t2
 mflo $t1            # now in whole seconds
 ```
 
-### Level 3 solvability fix
-
-The original Level 3 had row 8 columns 13–15 set to `'#'`, splitting the maze into two disconnected regions with no path to the exit. BFS confirmed neither side could reach the other. The fix opens those three cells to create a bottom corridor:
-
-```
-Before:  ###########  ###  E#
-After:   ###########        E#
-```
-
----
 
 ## 📄 License
 
